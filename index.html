@@ -9,6 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 
 <style>
+
 :root{
   --bg:#090e1a;
   --surface:#111827;
@@ -21,15 +22,20 @@
   --muted:#94a3b8;
   --border:rgba(255,255,255,0.07)
 }
+
 *{margin:0;padding:0;box-sizing:border-box}
+
 html{scroll-behavior:smooth}
+
 body{
   font-family:'DM Sans',sans-serif;
   background:var(--bg);
   color:var(--text);
   line-height:1.7
 }
+
 [id]{scroll-margin-top:80px}
+
 nav{
   position:sticky;
   top:0;
@@ -43,6 +49,7 @@ nav{
   justify-content:space-between;
   height:56px
 }
+
 nav .logo{
   font-family:'Space Mono',monospace;
   font-size:0.9rem;
@@ -50,6 +57,7 @@ nav .logo{
   letter-spacing:0.05em;
   flex-shrink:0
 }
+
 nav ul{
   list-style:none;
   display:flex;
@@ -59,6 +67,7 @@ nav ul{
   scrollbar-width:thin;
   white-space:nowrap
 }
+
 nav ul a{
   color:var(--muted);
   text-decoration:none;
@@ -67,7 +76,10 @@ nav ul a{
   letter-spacing:0.03em;
   transition:color 0.2s
 }
-nav ul a:hover{color:var(--blue-light)}
+
+nav ul a:hover{
+  color:var(--blue-light)
+}
 
 header{
   padding:90px 20px 70px;
@@ -81,6 +93,7 @@ header{
   position:relative;
   overflow:hidden
 }
+
 header::before{
   content:'';
   position:absolute;
@@ -88,6 +101,7 @@ header::before{
   background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none'%3E%3Cg fill='%233b82f6' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
   pointer-events:none
 }
+
 header img{
   width:130px;
   height:130px;
@@ -99,6 +113,7 @@ header img{
   position:relative;
   z-index:1
 }
+
 header h1{
   font-family:'Space Mono',monospace;
   font-size:2.6rem;
@@ -110,6 +125,7 @@ header h1{
   position:relative;
   z-index:1
 }
+
 header .subtitle{
   color:var(--muted);
   margin-top:10px;
@@ -117,6 +133,7 @@ header .subtitle{
   position:relative;
   z-index:1
 }
+
 header .tags{
   display:flex;
   flex-wrap:wrap;
@@ -126,6 +143,7 @@ header .tags{
   position:relative;
   z-index:1
 }
+
 header .tag{
   background:rgba(59,130,246,0.12);
   border:1px solid rgba(59,130,246,0.3);
@@ -135,11 +153,13 @@ header .tag{
   font-size:0.78rem;
   font-weight:500
 }
+
 header .tag.green{
   background:rgba(34,197,94,0.12);
   border-color:rgba(34,197,94,0.3);
   color:var(--green)
 }
+
 .btn{
   display:inline-block;
   margin-top:22px;
@@ -155,15 +175,18 @@ header .tag.green{
   position:relative;
   z-index:1
 }
+
 .btn:hover{
   background:#2563eb;
   transform:translateY(-1px)
 }
+
 .container{
   max-width:1080px;
   margin:auto;
   padding:20px 24px 60px
 }
+
 .section-title{
   font-family:'Space Mono',monospace;
   font-size:0.7rem;
@@ -175,12 +198,14 @@ header .tag.green{
   align-items:center;
   gap:12px
 }
+
 .section-title::after{
   content:'';
   flex:1;
   height:1px;
   background:var(--border)
 }
+
 .card{
   background:var(--surface);
   border:1px solid var(--border);
@@ -189,18 +214,27 @@ header .tag.green{
   margin-bottom:20px;
   transition:border-color 0.2s
 }
-.card:hover{border-color:rgba(59,130,246,0.2)}
+
+.card:hover{
+  border-color:rgba(59,130,246,0.2)
+}
+
 .about-text{
   color:var(--muted);
   font-size:1rem;
   line-height:1.85
 }
-.about-text strong{color:var(--text)}
+
+.about-text strong{
+  color:var(--text)
+}
+
 .skills-grid{
   display:flex;
   flex-wrap:wrap;
   gap:10px
 }
+
 .skill-pill{
   background:var(--surface2);
   border:1px solid var(--border);
@@ -212,10 +246,12 @@ header .tag.green{
   font-family:'Space Mono',monospace;
   transition:border-color 0.2s,color 0.2s
 }
+
 .skill-pill:hover{
   border-color:var(--blue);
   color:var(--blue-light)
 }
+
 .project-card{
   background:var(--surface);
   border:1px solid var(--border);
@@ -224,41 +260,60 @@ header .tag.green{
   margin-bottom:24px;
   transition:border-color 0.2s,transform 0.2s
 }
+
 .project-card:hover{
   border-color:rgba(59,130,246,0.3);
   transform:translateY(-2px)
 }
-.project-header{padding:20px 24px 14px}
+
+.project-header{
+  padding:20px 24px 14px
+}
+
 .project-header h3{
   font-family:'Space Mono',monospace;
   font-size:1.02rem;
   color:var(--text);
   margin-bottom:8px
 }
+
 .project-header p{
   color:var(--muted);
   font-size:0.91rem;
   line-height:1.75
 }
+
 .img-grid{
   display:grid;
   gap:6px;
   padding:0 6px 6px
 }
-.img-grid-3{grid-template-columns:repeat(3,1fr)}
-.img-grid-2{grid-template-columns:repeat(2,1fr)}
-.img-grid-1{grid-template-columns:1fr}
+
+.img-grid-3{
+  grid-template-columns:repeat(3,1fr)
+}
+
+.img-grid-2{
+  grid-template-columns:repeat(2,1fr)
+}
+
+.img-grid-1{
+  grid-template-columns:1fr
+}
+
 .img-grid img{
   width:100%;
   height:180px;
   object-fit:cover;
   border-radius:10px
 }
+
 .img-grid-1 img{
   height:320px;
   object-fit:contain;
   background:#0d1424
 }
+
 .sim-download-bar{
   display:flex;
   align-items:center;
@@ -269,10 +324,12 @@ header .tag.green{
   background:var(--surface2);
   border-top:1px solid var(--border)
 }
+
 .sim-download-bar span{
   color:var(--muted);
   font-size:0.84rem
 }
+
 .sim-download-bar a{
   display:inline-flex;
   align-items:center;
@@ -286,8 +343,15 @@ header .tag.green{
   text-decoration:none;
   transition:background 0.2s
 }
-.sim-download-bar a:hover{background:#2563eb}
-.video-block{margin-bottom:22px}
+
+.sim-download-bar a:hover{
+  background:#2563eb
+}
+
+.video-block{
+  margin-bottom:22px
+}
+
 .video-label{
   font-family:'Space Mono',monospace;
   font-size:0.75rem;
@@ -299,10 +363,12 @@ header .tag.green{
   gap:8px;
   text-transform:uppercase
 }
+
 .video-label::before{
   content:'▶';
   font-size:0.62rem
 }
+
 video{
   width:100%;
   border-radius:10px;
@@ -310,12 +376,14 @@ video{
   max-height:380px;
   display:block
 }
+
 .cert-list{
   list-style:none;
   display:grid;
   grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
   gap:10px
 }
+
 .cert-list li{
   background:var(--surface2);
   border:1px solid var(--border);
@@ -326,6 +394,7 @@ video{
   align-items:flex-start;
   gap:10px
 }
+
 .cert-list li::before{
   content:'✦';
   color:var(--blue);
@@ -333,38 +402,45 @@ video{
   margin-top:4px;
   flex-shrink:0
 }
+
 .cert-list .date{
   color:var(--muted);
   font-size:0.77rem;
   display:block;
   margin-top:3px
 }
+
 .lead-item{
   border-left:2px solid var(--blue);
   padding-left:16px;
   margin-bottom:18px
 }
+
 .lead-item h4{
   font-weight:600;
   color:var(--text);
   font-size:0.95rem
 }
+
 .lead-item .role-meta{
   color:var(--muted);
   font-size:0.82rem;
   margin-top:2px
 }
+
 .lead-item p{
   color:var(--muted);
   font-size:0.88rem;
   margin-top:6px
 }
+
 .contact-grid{
   display:flex;
   flex-wrap:wrap;
   gap:14px;
   justify-content:center
 }
+
 .contact-item{
   display:flex;
   align-items:center;
@@ -378,10 +454,12 @@ video{
   text-decoration:none;
   transition:border-color 0.2s,color 0.2s
 }
+
 .contact-item:hover{
   border-color:var(--blue);
   color:var(--blue-light)
 }
+
 footer{
   text-align:center;
   padding:30px 20px;
@@ -398,7 +476,11 @@ footer{
 .holder-project{
   border-color:rgba(59,130,246,.35)
 }
-.holder-project:hover{transform:none}
+
+.holder-project:hover{
+  transform:none
+}
+
 .holder-project .project-header{
   padding:28px 28px 22px;
   background:linear-gradient(
@@ -407,10 +489,12 @@ footer{
     transparent 68%
   )
 }
+
 .holder-project .project-header h3{
   font-size:clamp(1.15rem,2.4vw,1.6rem);
   line-height:1.4
 }
+
 .holder-context{
   font-family:'Space Mono',monospace;
   color:var(--cyan);
@@ -419,6 +503,7 @@ footer{
   text-transform:uppercase;
   margin-bottom:10px
 }
+
 .holder-brief{
   margin:0 28px 24px;
   padding:18px 20px;
@@ -426,17 +511,20 @@ footer{
   border:1px solid var(--border);
   border-radius:12px
 }
+
 .holder-brief h4,
 .holder-result h4{
   font-size:1rem;
   color:var(--text);
   margin-bottom:7px
 }
+
 .holder-brief p,
 .holder-result p{
   font-size:.9rem;
   color:var(--muted)
 }
+
 .holder-constraints{
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
@@ -446,22 +534,26 @@ footer{
   font-size:.85rem;
   color:var(--text)
 }
+
 .holder-constraints li{
   padding-left:17px;
   position:relative
 }
+
 .holder-constraints li::before{
   content:'•';
   position:absolute;
   left:0;
   color:var(--cyan)
 }
+
 .holder-process{
   list-style:none;
   margin:0 28px;
   padding:0 0 0 24px;
   border-left:1px solid rgba(96,165,250,.34)
 }
+
 .holder-step{
   position:relative;
   display:grid;
@@ -471,11 +563,16 @@ footer{
   padding:20px 0 26px;
   border-bottom:1px solid var(--border)
 }
-.holder-step:first-child{padding-top:0}
+
+.holder-step:first-child{
+  padding-top:0
+}
+
 .holder-step:last-child{
   border-bottom:0;
   padding-bottom:12px
 }
+
 .holder-step::before{
   content:attr(data-step);
   position:absolute;
@@ -491,19 +588,25 @@ footer{
   display:grid;
   place-items:center
 }
-.holder-step:first-child::before{top:0}
+
+.holder-step:first-child::before{
+  top:0
+}
+
 .holder-step h4{
   font-size:1.06rem;
   line-height:1.4;
   margin-bottom:9px;
   color:var(--text)
 }
+
 .holder-step p{
   font-size:.91rem;
   line-height:1.75;
   color:var(--muted);
   margin-bottom:10px
 }
+
 .holder-step .decision{
   padding-top:8px;
   border-top:1px solid var(--border);
@@ -511,19 +614,23 @@ footer{
   color:var(--muted);
   margin:0
 }
+
 .holder-step .decision strong{
   color:var(--blue-light);
   font-weight:600
 }
+
 .holder-media{
   display:grid;
   grid-template-columns:minmax(0,1fr);
   gap:12px;
   min-width:0
 }
+
 .holder-media.two{
   grid-template-columns:repeat(2,minmax(0,1fr))
 }
+
 .holder-media figure{
   background:#0d1424;
   border:1px solid var(--border);
@@ -531,10 +638,12 @@ footer{
   overflow:hidden;
   min-width:0
 }
+
 .holder-media a{
   display:block;
   overflow:hidden
 }
+
 .holder-media img{
   display:block;
   width:100%;
@@ -543,14 +652,22 @@ footer{
   background:#0d1424;
   transition:opacity .2s
 }
-.holder-media.two img{height:220px}
-.holder-media a:hover img{opacity:.88}
+
+.holder-media.two img{
+  height:220px
+}
+
+.holder-media a:hover img{
+  opacity:.88
+}
+
 .holder-media figcaption{
   padding:9px 12px;
   color:var(--muted);
   font-size:.77rem;
   line-height:1.55
 }
+
 .holder-result{
   margin:20px 28px 28px;
   padding:18px 20px;
@@ -558,62 +675,109 @@ footer{
   border:1px solid rgba(6,182,212,.24);
   border-radius:12px
 }
-.holder-result .skills-grid{margin-top:13px}
-.holder-result .skill-pill{font-size:.73rem}
+
+.holder-result .skills-grid{
+  margin-top:13px
+}
+
+.holder-result .skill-pill{
+  font-size:.73rem
+}
 
 a:focus-visible{
   outline:2px solid var(--cyan);
   outline-offset:3px
 }
 
-/* RESPONSIVE LAYOUT */
+/* RESPONSIVE DESIGN */
 
 @media(max-width:800px){
-  nav{padding:0 16px;gap:16px}
+
+  nav{
+    padding:0 16px;
+    gap:16px
+  }
+
   .holder-step{
     grid-template-columns:minmax(0,1fr);
     gap:12px
   }
+
 }
 
 @media(max-width:640px){
-  header h1{font-size:1.8rem}
-  nav ul{gap:13px;padding:8px 2px}
-  nav ul a{font-size:0.75rem}
-  .container{padding-left:14px;padding-right:14px}
+
+  header h1{
+    font-size:1.8rem
+  }
+
+  nav ul{
+    gap:13px;
+    padding:8px 2px
+  }
+
+  nav ul a{
+    font-size:0.75rem
+  }
+
+  .container{
+    padding-left:14px;
+    padding-right:14px
+  }
+
   .img-grid-3{
     grid-template-columns:repeat(2,1fr)
   }
+
   .img-grid-2{
     grid-template-columns:repeat(2,minmax(0,1fr))
   }
+
   .holder-project .project-header{
     padding:20px 16px 18px
   }
+
   .holder-brief,.holder-result{
     margin-left:16px;
     margin-right:16px;
     padding:14px
   }
-  .holder-constraints{grid-template-columns:1fr}
+
+  .holder-constraints{
+    grid-template-columns:1fr
+  }
+
   .holder-process{
     margin-left:31px;
     margin-right:16px;
     padding-left:21px
   }
-  .holder-step::before{left:-37px}
-  .holder-media.two{grid-template-columns:1fr}
+
+  .holder-step::before{
+    left:-37px
+  }
+
+  .holder-media.two{
+    grid-template-columns:1fr
+  }
+
   .holder-media img,
   .holder-media.two img{
     height:auto;
     max-height:340px
   }
+
   .contact-item{
     max-width:100%;
     overflow-wrap:anywhere
   }
-  .contact-item span{flex-shrink:0}
+
+  .contact-item span{
+    flex-shrink:0
+  }
+
 }
+
 </style>
 </head>
 
@@ -622,7 +786,9 @@ a:focus-visible{
 <!-- NAVIGATION -->
 
 <nav>
+
   <div class="logo">UP.exe</div>
+
   <ul>
     <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
@@ -633,11 +799,13 @@ a:focus-visible{
     <li><a href="#certs">Certs</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
+
 </nav>
 
 <!-- HEADER -->
 
 <header>
+
   <img src="head.jpg" alt="Utsab Pandey">
 
   <h1>Utsab Pandey</h1>
@@ -647,17 +815,29 @@ a:focus-visible{
   </p>
 
   <div class="tags">
-    <span class="tag">4.0 GPA · President's List</span>
-    <span class="tag">NSF / NIH / USDA Researcher</span>
-    <span class="tag">Autodesk Ambassador</span>
+
+    <span class="tag">
+      4.0 GPA · President's List
+    </span>
+
+    <span class="tag">
+      NSF / NIH / USDA Researcher
+    </span>
+
+    <span class="tag">
+      Autodesk Ambassador
+    </span>
+
     <span class="tag green">
       🟢 Open to Summer 2027 Internships & Co-op · CPT Authorized
     </span>
+
   </div>
 
   <a href="Utsab_Pandey_Resume.pdf" class="btn" download>
     ⬇ Download Resume
   </a>
+
 </header>
 
 <div class="container">
@@ -667,9 +847,11 @@ a:focus-visible{
   <div class="section-title" id="about">About</div>
 
   <div class="card">
+
     <p class="about-text">
-      Mechanical Engineering Honors student at Texas State
-      University with a <strong>4.0 GPA</strong> and active
+
+      Mechanical Engineering Honors student at Texas State University
+      with a <strong>4.0 GPA</strong> and active
       <strong>NSF/NIH/USDA-funded undergraduate researcher</strong>
       in AFM parametric sensing.
 
@@ -683,7 +865,9 @@ a:focus-visible{
       in mechanical, manufacturing, or product engineering.
 
       <strong>CPT-authorized — no sponsorship required.</strong>
+
     </p>
+
   </div>
 
   <!-- TECHNICAL SKILLS -->
@@ -691,7 +875,9 @@ a:focus-visible{
   <div class="section-title" id="skills">Technical Skills</div>
 
   <div class="card">
+
     <div class="skills-grid">
+
       <span class="skill-pill">SolidWorks</span>
       <span class="skill-pill">AutoCAD</span>
       <span class="skill-pill">Fusion 360</span>
@@ -711,7 +897,9 @@ a:focus-visible{
       <span class="skill-pill">Optical Fiber Coating</span>
       <span class="skill-pill">Surface Characterization</span>
       <span class="skill-pill">Thermal FEA Simulation</span>
+
     </div>
+
   </div>
 
   <!-- ENGINEERING PROJECTS -->
@@ -721,7 +909,8 @@ a:focus-visible{
   </div>
 
   <!-- ====================================
-       NEW PROJECT: AFM CANTILEVER HOLDER
+       AFM CANTILEVER HOLDER
+       ENGINEERING DESIGN PROCESS
   ===================================== -->
 
   <article class="project-card holder-project"
@@ -739,11 +928,10 @@ a:focus-visible{
       </h3>
 
       <p>
-        Developed a custom holder from scratch as part of our
-        AFM research team, translating the requirements of a
-        delicate cantilever into a compact, fabricated mechanical
-        assembly for optical sensing and electrostatic actuation
-        experiments.
+        Developed a custom holder from scratch as part of our AFM
+        research team, translating the requirements of a delicate
+        cantilever into a compact, fabricated mechanical assembly
+        for optical sensing and electrostatic actuation experiments.
       </p>
 
     </div>
@@ -763,19 +951,23 @@ a:focus-visible{
       </p>
 
       <ul class="holder-constraints">
+
         <li>
           Compact geometry suitable for the research setup
         </li>
+
         <li>
-          Secure chip retention without obstructing
-          the cantilever
+          Secure chip retention without obstructing the cantilever
         </li>
+
         <li>
           Removable mounting with magnetic attachment
         </li>
+
         <li>
           Accessible conductive contact for electrical actuation
         </li>
+
       </ul>
 
     </div>
@@ -800,9 +992,12 @@ a:focus-visible{
           </p>
 
           <p class="decision">
+
             <strong>Design decision:</strong>
+
             Separate the functions of chip positioning,
             clamping and attachment to the experimental stage.
+
           </p>
 
         </div>
@@ -810,10 +1005,10 @@ a:focus-visible{
         <div class="holder-media two">
 
           <figure>
+
             <a href="concept_development_2.jpg"
                target="_blank"
-               rel="noopener"
-               aria-label="Open full initial concept sketch">
+               rel="noopener">
 
               <img src="concept_development_2.jpg"
                    alt="Whiteboard sketches showing magnetic mounting, cantilever slot and clamping concepts"
@@ -825,15 +1020,16 @@ a:focus-visible{
             <figcaption>
               Initial concept sketches and mounting approach.
             </figcaption>
+
           </figure>
 
           <figure>
-            <a href="concept_development_1.webp"
-               target="_blank"
-               rel="noopener"
-               aria-label="Open full detailed concept sketch">
 
-              <img src="concept_development_1.webp"
+            <a href="concept_development_1.jpg"
+               target="_blank"
+               rel="noopener">
+
+              <img src="concept_development_1.jpg"
                    alt="Close-up of whiteboard sketch showing chip slot, fastener hole and preliminary dimensions"
                    loading="lazy"
                    decoding="async">
@@ -843,6 +1039,7 @@ a:focus-visible{
             <figcaption>
               Detailed sketch of chip slot and fastener geometry.
             </figcaption>
+
           </figure>
 
         </div>
@@ -861,14 +1058,17 @@ a:focus-visible{
             Converted the initial concepts into small
             3D-printed prototypes. Explored different mounting
             layouts, including single- and four-magnet
-            configurations, before progressing to the
-            assembled holder.
+            configurations, before progressing to the assembled
+            holder.
           </p>
 
           <p class="decision">
+
             <strong>Design decision:</strong>
+
             Use rapid prototyping to compare mounting geometries
             and assess component fit before final assembly.
+
           </p>
 
         </div>
@@ -876,10 +1076,10 @@ a:focus-visible{
         <div class="holder-media">
 
           <figure>
+
             <a href="prototypes.jpg"
                target="_blank"
-               rel="noopener"
-               aria-label="Open full prototype photograph">
+               rel="noopener">
 
               <img src="prototypes.jpg"
                    alt="Multiple yellow prototype holder bodies with different mounting-hole and magnet layouts"
@@ -910,16 +1110,20 @@ a:focus-visible{
           <p>
             Assembled the printed holder body with a
             screw-fastened copper strip and the cantilever chip.
-            The strip serves as a mechanical contact and
-            provides a conductive interface, while the chip
-            slot leaves the cantilever accessible.
+
+            The strip serves as a mechanical contact and provides
+            a conductive interface, while the chip slot leaves the
+            cantilever accessible.
           </p>
 
           <p class="decision">
+
             <strong>Design decision:</strong>
-            Combine an electrically conductive metal contact
-            with a compact polymer body rather than make the
-            entire holder conductive.
+
+            Combine an electrically conductive metal contact with a
+            compact polymer body rather than make the entire holder
+            conductive.
+
           </p>
 
         </div>
@@ -930,8 +1134,7 @@ a:focus-visible{
 
             <a href="assembeld_part.jpg"
                target="_blank"
-               rel="noopener"
-               aria-label="Open full assembled holder photograph">
+               rel="noopener">
 
               <img src="assembeld_part.jpg"
                    alt="Assembled blue 3D-printed cantilever holder with a copper strip secured by a screw"
@@ -961,16 +1164,20 @@ a:focus-visible{
 
           <p>
             Developed a compact final assembly incorporating
-            four magnets on its underside. The removable
-            magnetic mounting arrangement is intended to
-            simplify installation and handling of the holder
+            four magnets on its underside.
+
+            The removable magnetic mounting arrangement is intended
+            to simplify installation and handling of the holder
             within the experimental setup.
           </p>
 
           <p class="decision">
+
             <strong>Design decision:</strong>
+
             Integrate the mounting and electrical-contact features
             into a single removable component.
+
           </p>
 
         </div>
@@ -979,12 +1186,11 @@ a:focus-visible{
 
           <figure>
 
-            <a href="final_product.webp"
+            <a href="final_product.jpg"
                target="_blank"
-               rel="noopener"
-               aria-label="Open full final holder photograph">
+               rel="noopener">
 
-              <img src="final_product.webp"
+              <img src="final_product.jpg"
                    alt="Finished blue cantilever holder viewed from underneath showing four circular magnets"
                    loading="lazy"
                    decoding="async">
@@ -992,8 +1198,7 @@ a:focus-visible{
             </a>
 
             <figcaption>
-              Finished holder with a four-magnet
-              mounting interface.
+              Finished holder with a four-magnet mounting interface.
             </figcaption>
 
           </figure>
@@ -1002,7 +1207,7 @@ a:focus-visible{
 
       </li>
 
-      <!-- STEP 5: RESEARCH INTEGRATION -->
+      <!-- STEP 5: EXPERIMENTAL INTEGRATION -->
 
       <li class="holder-step" data-step="05">
 
@@ -1012,16 +1217,21 @@ a:focus-visible{
 
           <p>
             Installed the holder in the optical-fiber/cantilever
-            research setup and aligned the fiber with the
-            exposed cantilever. The assembly supports ongoing
-            work on optical displacement sensing, electrostatic
-            excitation and parametric stiffness modulation.
+            research setup and aligned the fiber with the exposed
+            cantilever.
+
+            The assembly supports ongoing work on optical
+            displacement sensing, electrostatic excitation and
+            parametric stiffness modulation.
           </p>
 
           <p class="decision">
+
             <strong>Next engineering check:</strong>
+
             Characterize mounting repeatability, electrical
             continuity and alignment stability during experiments.
+
           </p>
 
         </div>
@@ -1030,12 +1240,11 @@ a:focus-visible{
 
           <figure>
 
-            <a href="afmcon.webp"
+            <a href="afmcon.jpg"
                target="_blank"
-               rel="noopener"
-               aria-label="Open full AFM integration photograph">
+               rel="noopener">
 
-              <img src="afmcon.webp"
+              <img src="afmcon.jpg"
                    alt="Magnified view of an optical fiber positioned near the tip of an AFM cantilever"
                    loading="lazy"
                    decoding="async">
@@ -1064,13 +1273,14 @@ a:focus-visible{
       <p>
         Delivered a physical cantilever holder from an initial
         sketch through iterative fabrication and integration
-        into a research apparatus. The project demonstrates
-        requirement-driven design across mechanical mounting,
-        electrical interfacing and experimental accessibility.
+        into a research apparatus.
+
+        The project demonstrates requirement-driven design
+        across mechanical mounting, electrical interfacing
+        and experimental accessibility.
       </p>
 
-      <div class="skills-grid"
-           aria-label="Skills demonstrated">
+      <div class="skills-grid">
 
         <span class="skill-pill">Concept Development</span>
         <span class="skill-pill">Mechanical Design</span>
@@ -1096,12 +1306,13 @@ a:focus-visible{
       </h3>
 
       <p>
-        Conducted steady-state thermal radiation simulation in
-        SolidWorks Simulation on a double-jacket biomass
-        pyrolysis reactor. Applied 800 W heat input to the inner
-        jacket (Alloy Steel, 700 °C) and modeled
-        surface-to-ambient radiation to the outer jacket
-        (Plain Carbon Steel, 25 °C).
+        Conducted steady-state thermal radiation simulation
+        in SolidWorks Simulation on a double-jacket biomass
+        pyrolysis reactor.
+
+        Applied 800 W heat input to the inner jacket
+        (Alloy Steel, 700 °C) and modeled surface-to-ambient
+        radiation to the outer jacket (Plain Carbon Steel, 25 °C).
 
         Configured physically accurate oxidized emissivity values
         (ε = 0.70 inner, ε = 0.80 outer).
@@ -1129,11 +1340,12 @@ a:focus-visible{
 
       <div class="video-label"
            style="padding:12px 18px 8px">
+
         Thermal Radiation Simulation — SolidWorks Walkthrough
+
       </div>
 
-      <video controls
-             src="simulation.mp4"
+      <video controls src="simulation.mp4"
              style="border-radius:10px;width:100%;max-height:360px;background:#000;display:block;margin-bottom:6px">
       </video>
 
@@ -1172,16 +1384,18 @@ a:focus-visible{
         Selected high-temperature materials with insulation
         and pressure containment systems.
 
-        Stress and thermal analysis validated design
-        integrity across all operating conditions.
+        Stress and thermal analysis validated design integrity
+        across all operating conditions.
       </p>
 
     </div>
 
     <div class="img-grid img-grid-3">
+
       <img src="pyro1.png" alt="Pyrolysis Reactor">
       <img src="pyroinner.png" alt="Reactor Interior">
       <img src="pyrolid.png" alt="Reactor Lid">
+
     </div>
 
   </div>
@@ -1198,8 +1412,7 @@ a:focus-visible{
         Designed a linkage-based interface mechanism to improve
         ATM accessibility for disabled users.
 
-        Developed and iterated CAD models through multiple
-        design cycles.
+        Developed and iterated CAD models through multiple design cycles.
 
         Fabricated and validated physical prototypes using
         3D printing, confirming linkage performance against
@@ -1209,9 +1422,11 @@ a:focus-visible{
     </div>
 
     <div class="img-grid img-grid-3">
+
       <img src="atm1.jpg.jpg" alt="ATM Device">
       <img src="atm2.jpg.jpg" alt="ATM Linkage">
       <img src="atm3.jpg.jpg" alt="ATM Prototype">
+
     </div>
 
   </div>
@@ -1228,16 +1443,17 @@ a:focus-visible{
         Precision optical fiber alignment and nanoscale
         splicing achieving ~0.01 dB fusion loss.
 
-        Developed alignment protocols for sub-millimeter
-        fiber geometries used in AFM cantilever actuation
-        research.
+        Developed alignment protocols for sub-millimeter fiber
+        geometries used in AFM cantilever actuation research.
       </p>
 
     </div>
 
     <div class="img-grid img-grid-2">
+
       <img src="fusion1.jpg.jpg" alt="Fusion Splice 1">
       <img src="fusion2.jpg.jpg" alt="Fusion Splice 2">
+
     </div>
 
   </div>
@@ -1251,8 +1467,8 @@ a:focus-visible{
       <h3>Sparki Robot + Egg Mechanism</h3>
 
       <p>
-        Developed passive geometry-based mechanism to
-        reorient objects without active control.
+        Developed passive geometry-based mechanism to reorient
+        objects without active control.
 
         Integrated Arduino sensors and robotic system
         for real-time interaction.
@@ -1264,18 +1480,18 @@ a:focus-visible{
     </div>
 
     <div class="img-grid img-grid-3">
+
       <img src="sparki1.jpg.jpg" alt="Sparki Robot">
       <img src="sparki2.jpg.jpg" alt="Sparki Setup">
       <img src="egg1.png" alt="Egg Mechanism">
+
     </div>
 
   </div>
 
   <!-- RESEARCH -->
 
-  <div class="section-title" id="research">
-    Research
-  </div>
+  <div class="section-title" id="research">Research</div>
 
   <div class="project-card">
 
@@ -1289,8 +1505,7 @@ a:focus-visible{
       <p>
         Engineered precision Ag-coated optical fiber electrodes
         for AFM cantilever actuation, incorporating TiO₂
-        dielectric insulation layer achieving ~30% target
-        reflectivity.
+        dielectric insulation layer achieving ~30% target reflectivity.
 
         Developed repeatable epoxy masking process enabling
         selective thin-film deposition on sub-millimeter
@@ -1319,12 +1534,14 @@ a:focus-visible{
     </div>
 
     <div class="img-grid img-grid-3">
+
       <img src="lab1.jpg" alt="AFM Lab">
       <img src="lab2.jpg" alt="AFM Setup">
       <img src="lab3.jpg" alt="AFM Measurement">
       <img src="l1.jpg" alt="Lab Work 1">
       <img src="l2.jpg" alt="Lab Work 2">
       <img src="l3.jpg" alt="Lab Work 3">
+
     </div>
 
   </div>
@@ -1512,9 +1729,9 @@ a:focus-visible{
       </div>
 
       <p>
-        Designed and led structured learning sessions
-        for 90+ students covering thermodynamics,
-        kinetics, and energy systems.
+        Designed and led structured learning sessions for
+        90+ students covering thermodynamics, kinetics,
+        and energy systems.
       </p>
 
     </div>
@@ -1545,8 +1762,7 @@ a:focus-visible{
 
       <p>
         Bobcat Aerospace · RAS IEEE
-        (Robotics and Automation Society)
-        — building a sumo bot
+        (Robotics and Automation Society) — building a sumo bot
       </p>
 
     </div>
@@ -1555,32 +1771,26 @@ a:focus-visible{
 
   <!-- CONTACT -->
 
-  <div class="section-title" id="contact">
-    Contact
-  </div>
+  <div class="section-title" id="contact">Contact</div>
 
   <div class="card">
 
     <div class="contact-grid">
 
-      <a href="tel:+17372130049"
-         class="contact-item">
-        <span>📞</span>
-        +1 (737) 213-0049
+      <a href="tel:+17372130049" class="contact-item">
+        <span>📞</span> +1 (737) 213-0049
       </a>
 
       <a href="mailto:pandeyutsab554@gmail.com"
          class="contact-item">
-        <span>📧</span>
-        pandeyutsab554@gmail.com
+        <span>📧</span> pandeyutsab554@gmail.com
       </a>
 
       <a href="https://linkedin.com/in/utsab-pandey-500515246"
          target="_blank"
          rel="noopener"
          class="contact-item">
-        <span>🔗</span>
-        LinkedIn Profile
+        <span>🔗</span> LinkedIn Profile
       </a>
 
     </div>
