@@ -1,75 +1,625 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Utsab Pandey | Mechanical Engineer</title>
+
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
 <style>
-:root{--bg:#090e1a;--surface:#111827;--surface2:#1a2538;--blue:#3b82f6;--blue-light:#60a5fa;--green:#22c55e;--cyan:#06b6d4;--text:#e2e8f0;--muted:#94a3b8;--border:rgba(255,255,255,0.07)}
+:root{
+  --bg:#090e1a;
+  --surface:#111827;
+  --surface2:#1a2538;
+  --blue:#3b82f6;
+  --blue-light:#60a5fa;
+  --green:#22c55e;
+  --cyan:#06b6d4;
+  --text:#e2e8f0;
+  --muted:#94a3b8;
+  --border:rgba(255,255,255,0.07)
+}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
-nav{position:sticky;top:0;z-index:100;background:rgba(9,14,26,0.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 40px;display:flex;align-items:center;justify-content:space-between;height:56px}
-nav .logo{font-family:'Space Mono',monospace;font-size:0.9rem;color:var(--blue-light);letter-spacing:0.05em}
-nav ul{list-style:none;display:flex;gap:24px}
-nav ul a{color:var(--muted);text-decoration:none;font-size:0.82rem;font-weight:500;letter-spacing:0.03em;transition:color 0.2s}
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.7
+}
+[id]{scroll-margin-top:80px}
+nav{
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(9,14,26,0.93);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+  padding:0 40px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  height:56px
+}
+nav .logo{
+  font-family:'Space Mono',monospace;
+  font-size:0.9rem;
+  color:var(--blue-light);
+  letter-spacing:0.05em;
+  flex-shrink:0
+}
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:24px;
+  min-width:0;
+  overflow-x:auto;
+  scrollbar-width:thin;
+  white-space:nowrap
+}
+nav ul a{
+  color:var(--muted);
+  text-decoration:none;
+  font-size:0.82rem;
+  font-weight:500;
+  letter-spacing:0.03em;
+  transition:color 0.2s
+}
 nav ul a:hover{color:var(--blue-light)}
-header{padding:90px 20px 70px;text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(59,130,246,0.14) 0%,transparent 70%);border-bottom:1px solid var(--border);position:relative;overflow:hidden}
-header::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none'%3E%3Cg fill='%233b82f6' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");pointer-events:none}
-header img{width:130px;height:130px;border-radius:50%;object-fit:cover;border:3px solid var(--blue);box-shadow:0 0 30px rgba(59,130,246,0.3);margin-bottom:20px;position:relative;z-index:1}
-header h1{font-family:'Space Mono',monospace;font-size:2.6rem;letter-spacing:-0.02em;background:linear-gradient(135deg,#fff 0%,var(--blue-light) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;position:relative;z-index:1}
-header .subtitle{color:var(--muted);margin-top:10px;font-size:1rem;position:relative;z-index:1}
-header .tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px;position:relative;z-index:1}
-header .tag{background:rgba(59,130,246,0.12);border:1px solid rgba(59,130,246,0.3);color:var(--blue-light);padding:4px 12px;border-radius:20px;font-size:0.78rem;font-weight:500}
-header .tag.green{background:rgba(34,197,94,0.12);border-color:rgba(34,197,94,0.3);color:var(--green)}
-.btn{display:inline-block;margin-top:22px;padding:11px 24px;background:var(--blue);color:white;text-decoration:none;border-radius:8px;font-weight:600;font-size:0.9rem;transition:background 0.2s,transform 0.15s;box-shadow:0 4px 20px rgba(59,130,246,0.3);position:relative;z-index:1}
-.btn:hover{background:#2563eb;transform:translateY(-1px)}
-.container{max-width:1080px;margin:auto;padding:20px 24px 60px}
-.section-title{font-family:'Space Mono',monospace;font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--blue);margin:52px 0 16px;display:flex;align-items:center;gap:12px}
-.section-title::after{content:'';flex:1;height:1px;background:var(--border)}
-.card{background:var(--surface);border:1px solid var(--border);padding:24px;border-radius:16px;margin-bottom:20px;transition:border-color 0.2s}
+
+header{
+  padding:90px 20px 70px;
+  text-align:center;
+  background:radial-gradient(
+    ellipse at 50% 0%,
+    rgba(59,130,246,0.14) 0%,
+    transparent 70%
+  );
+  border-bottom:1px solid var(--border);
+  position:relative;
+  overflow:hidden
+}
+header::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none'%3E%3Cg fill='%233b82f6' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  pointer-events:none
+}
+header img{
+  width:130px;
+  height:130px;
+  border-radius:50%;
+  object-fit:cover;
+  border:3px solid var(--blue);
+  box-shadow:0 0 30px rgba(59,130,246,0.3);
+  margin-bottom:20px;
+  position:relative;
+  z-index:1
+}
+header h1{
+  font-family:'Space Mono',monospace;
+  font-size:2.6rem;
+  letter-spacing:-0.02em;
+  background:linear-gradient(135deg,#fff 0%,var(--blue-light) 100%);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  background-clip:text;
+  position:relative;
+  z-index:1
+}
+header .subtitle{
+  color:var(--muted);
+  margin-top:10px;
+  font-size:1rem;
+  position:relative;
+  z-index:1
+}
+header .tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  justify-content:center;
+  margin-top:16px;
+  position:relative;
+  z-index:1
+}
+header .tag{
+  background:rgba(59,130,246,0.12);
+  border:1px solid rgba(59,130,246,0.3);
+  color:var(--blue-light);
+  padding:4px 12px;
+  border-radius:20px;
+  font-size:0.78rem;
+  font-weight:500
+}
+header .tag.green{
+  background:rgba(34,197,94,0.12);
+  border-color:rgba(34,197,94,0.3);
+  color:var(--green)
+}
+.btn{
+  display:inline-block;
+  margin-top:22px;
+  padding:11px 24px;
+  background:var(--blue);
+  color:white;
+  text-decoration:none;
+  border-radius:8px;
+  font-weight:600;
+  font-size:0.9rem;
+  transition:background 0.2s,transform 0.15s;
+  box-shadow:0 4px 20px rgba(59,130,246,0.3);
+  position:relative;
+  z-index:1
+}
+.btn:hover{
+  background:#2563eb;
+  transform:translateY(-1px)
+}
+.container{
+  max-width:1080px;
+  margin:auto;
+  padding:20px 24px 60px
+}
+.section-title{
+  font-family:'Space Mono',monospace;
+  font-size:0.7rem;
+  letter-spacing:0.15em;
+  text-transform:uppercase;
+  color:var(--blue);
+  margin:52px 0 16px;
+  display:flex;
+  align-items:center;
+  gap:12px
+}
+.section-title::after{
+  content:'';
+  flex:1;
+  height:1px;
+  background:var(--border)
+}
+.card{
+  background:var(--surface);
+  border:1px solid var(--border);
+  padding:24px;
+  border-radius:16px;
+  margin-bottom:20px;
+  transition:border-color 0.2s
+}
 .card:hover{border-color:rgba(59,130,246,0.2)}
-.about-text{color:var(--muted);font-size:1rem;line-height:1.85}
+.about-text{
+  color:var(--muted);
+  font-size:1rem;
+  line-height:1.85
+}
 .about-text strong{color:var(--text)}
-.skills-grid{display:flex;flex-wrap:wrap;gap:10px}
-.skill-pill{background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:6px 14px;border-radius:8px;font-size:0.84rem;font-weight:500;font-family:'Space Mono',monospace;transition:border-color 0.2s,color 0.2s}
-.skill-pill:hover{border-color:var(--blue);color:var(--blue-light)}
-.project-card{background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;margin-bottom:24px;transition:border-color 0.2s,transform 0.2s}
-.project-card:hover{border-color:rgba(59,130,246,0.3);transform:translateY(-2px)}
+.skills-grid{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px
+}
+.skill-pill{
+  background:var(--surface2);
+  border:1px solid var(--border);
+  color:var(--text);
+  padding:6px 14px;
+  border-radius:8px;
+  font-size:0.84rem;
+  font-weight:500;
+  font-family:'Space Mono',monospace;
+  transition:border-color 0.2s,color 0.2s
+}
+.skill-pill:hover{
+  border-color:var(--blue);
+  color:var(--blue-light)
+}
+.project-card{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:16px;
+  overflow:hidden;
+  margin-bottom:24px;
+  transition:border-color 0.2s,transform 0.2s
+}
+.project-card:hover{
+  border-color:rgba(59,130,246,0.3);
+  transform:translateY(-2px)
+}
 .project-header{padding:20px 24px 14px}
-.project-header h3{font-family:'Space Mono',monospace;font-size:1.02rem;color:var(--text);margin-bottom:8px}
-.project-header p{color:var(--muted);font-size:0.91rem;line-height:1.75}
-.img-grid{display:grid;gap:6px;padding:0 6px 6px}
+.project-header h3{
+  font-family:'Space Mono',monospace;
+  font-size:1.02rem;
+  color:var(--text);
+  margin-bottom:8px
+}
+.project-header p{
+  color:var(--muted);
+  font-size:0.91rem;
+  line-height:1.75
+}
+.img-grid{
+  display:grid;
+  gap:6px;
+  padding:0 6px 6px
+}
 .img-grid-3{grid-template-columns:repeat(3,1fr)}
 .img-grid-2{grid-template-columns:repeat(2,1fr)}
 .img-grid-1{grid-template-columns:1fr}
-.img-grid img{width:100%;height:180px;object-fit:cover;border-radius:10px}
-.img-grid-1 img{height:320px;object-fit:contain;background:#0d1424}
-.sim-download-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:14px 24px;background:var(--surface2);border-top:1px solid var(--border)}
-.sim-download-bar span{color:var(--muted);font-size:0.84rem}
-.sim-download-bar a{display:inline-flex;align-items:center;gap:8px;padding:8px 18px;background:var(--blue);color:white;border-radius:8px;font-size:0.84rem;font-weight:600;text-decoration:none;transition:background 0.2s}
+.img-grid img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:10px
+}
+.img-grid-1 img{
+  height:320px;
+  object-fit:contain;
+  background:#0d1424
+}
+.sim-download-bar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:12px;
+  padding:14px 24px;
+  background:var(--surface2);
+  border-top:1px solid var(--border)
+}
+.sim-download-bar span{
+  color:var(--muted);
+  font-size:0.84rem
+}
+.sim-download-bar a{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:8px 18px;
+  background:var(--blue);
+  color:white;
+  border-radius:8px;
+  font-size:0.84rem;
+  font-weight:600;
+  text-decoration:none;
+  transition:background 0.2s
+}
 .sim-download-bar a:hover{background:#2563eb}
 .video-block{margin-bottom:22px}
-.video-label{font-family:'Space Mono',monospace;font-size:0.75rem;letter-spacing:0.1em;color:var(--cyan);margin-bottom:8px;display:flex;align-items:center;gap:8px;text-transform:uppercase}
-.video-label::before{content:'▶';font-size:0.62rem}
-video{width:100%;border-radius:10px;background:#000;max-height:380px;display:block}
-.cert-list{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
-.cert-list li{background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:12px 16px;font-size:0.87rem;display:flex;align-items:flex-start;gap:10px}
-.cert-list li::before{content:'✦';color:var(--blue);font-size:0.68rem;margin-top:4px;flex-shrink:0}
-.cert-list .date{color:var(--muted);font-size:0.77rem;display:block;margin-top:3px}
-.lead-item{border-left:2px solid var(--blue);padding-left:16px;margin-bottom:18px}
-.lead-item h4{font-weight:600;color:var(--text);font-size:0.95rem}
-.lead-item .role-meta{color:var(--muted);font-size:0.82rem;margin-top:2px}
-.lead-item p{color:var(--muted);font-size:0.88rem;margin-top:6px}
-.contact-grid{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
-.contact-item{display:flex;align-items:center;gap:10px;background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:12px 20px;font-size:0.9rem;color:var(--text);text-decoration:none;transition:border-color 0.2s,color 0.2s}
-.contact-item:hover{border-color:var(--blue);color:var(--blue-light)}
-footer{text-align:center;padding:30px 20px;color:var(--muted);font-size:0.78rem;border-top:1px solid var(--border);font-family:'Space Mono',monospace}
-@media(max-width:640px){header h1{font-size:1.8rem}nav ul{gap:14px}nav ul a{font-size:0.75rem}.img-grid-3{grid-template-columns:repeat(2,1fr)}}
+.video-label{
+  font-family:'Space Mono',monospace;
+  font-size:0.75rem;
+  letter-spacing:0.1em;
+  color:var(--cyan);
+  margin-bottom:8px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  text-transform:uppercase
+}
+.video-label::before{
+  content:'▶';
+  font-size:0.62rem
+}
+video{
+  width:100%;
+  border-radius:10px;
+  background:#000;
+  max-height:380px;
+  display:block
+}
+.cert-list{
+  list-style:none;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:10px
+}
+.cert-list li{
+  background:var(--surface2);
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:12px 16px;
+  font-size:0.87rem;
+  display:flex;
+  align-items:flex-start;
+  gap:10px
+}
+.cert-list li::before{
+  content:'✦';
+  color:var(--blue);
+  font-size:0.68rem;
+  margin-top:4px;
+  flex-shrink:0
+}
+.cert-list .date{
+  color:var(--muted);
+  font-size:0.77rem;
+  display:block;
+  margin-top:3px
+}
+.lead-item{
+  border-left:2px solid var(--blue);
+  padding-left:16px;
+  margin-bottom:18px
+}
+.lead-item h4{
+  font-weight:600;
+  color:var(--text);
+  font-size:0.95rem
+}
+.lead-item .role-meta{
+  color:var(--muted);
+  font-size:0.82rem;
+  margin-top:2px
+}
+.lead-item p{
+  color:var(--muted);
+  font-size:0.88rem;
+  margin-top:6px
+}
+.contact-grid{
+  display:flex;
+  flex-wrap:wrap;
+  gap:14px;
+  justify-content:center
+}
+.contact-item{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  background:var(--surface2);
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:12px 20px;
+  font-size:0.9rem;
+  color:var(--text);
+  text-decoration:none;
+  transition:border-color 0.2s,color 0.2s
+}
+.contact-item:hover{
+  border-color:var(--blue);
+  color:var(--blue-light)
+}
+footer{
+  text-align:center;
+  padding:30px 20px;
+  color:var(--muted);
+  font-size:0.78rem;
+  border-top:1px solid var(--border);
+  font-family:'Space Mono',monospace
+}
+
+/* ====================================
+   AFM CANTILEVER HOLDER CASE STUDY
+==================================== */
+
+.holder-project{
+  border-color:rgba(59,130,246,.35)
+}
+.holder-project:hover{transform:none}
+.holder-project .project-header{
+  padding:28px 28px 22px;
+  background:linear-gradient(
+    120deg,
+    rgba(59,130,246,.12),
+    transparent 68%
+  )
+}
+.holder-project .project-header h3{
+  font-size:clamp(1.15rem,2.4vw,1.6rem);
+  line-height:1.4
+}
+.holder-context{
+  font-family:'Space Mono',monospace;
+  color:var(--cyan);
+  font-size:.74rem;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  margin-bottom:10px
+}
+.holder-brief{
+  margin:0 28px 24px;
+  padding:18px 20px;
+  background:var(--surface2);
+  border:1px solid var(--border);
+  border-radius:12px
+}
+.holder-brief h4,
+.holder-result h4{
+  font-size:1rem;
+  color:var(--text);
+  margin-bottom:7px
+}
+.holder-brief p,
+.holder-result p{
+  font-size:.9rem;
+  color:var(--muted)
+}
+.holder-constraints{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:9px 20px;
+  list-style:none;
+  margin-top:13px;
+  font-size:.85rem;
+  color:var(--text)
+}
+.holder-constraints li{
+  padding-left:17px;
+  position:relative
+}
+.holder-constraints li::before{
+  content:'•';
+  position:absolute;
+  left:0;
+  color:var(--cyan)
+}
+.holder-process{
+  list-style:none;
+  margin:0 28px;
+  padding:0 0 0 24px;
+  border-left:1px solid rgba(96,165,250,.34)
+}
+.holder-step{
+  position:relative;
+  display:grid;
+  grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);
+  gap:24px;
+  align-items:start;
+  padding:20px 0 26px;
+  border-bottom:1px solid var(--border)
+}
+.holder-step:first-child{padding-top:0}
+.holder-step:last-child{
+  border-bottom:0;
+  padding-bottom:12px
+}
+.holder-step::before{
+  content:attr(data-step);
+  position:absolute;
+  left:-40px;
+  top:20px;
+  width:30px;
+  height:30px;
+  border-radius:50%;
+  background:var(--surface2);
+  border:1px solid rgba(96,165,250,.55);
+  color:var(--blue-light);
+  font:700 .76rem 'Space Mono',monospace;
+  display:grid;
+  place-items:center
+}
+.holder-step:first-child::before{top:0}
+.holder-step h4{
+  font-size:1.06rem;
+  line-height:1.4;
+  margin-bottom:9px;
+  color:var(--text)
+}
+.holder-step p{
+  font-size:.91rem;
+  line-height:1.75;
+  color:var(--muted);
+  margin-bottom:10px
+}
+.holder-step .decision{
+  padding-top:8px;
+  border-top:1px solid var(--border);
+  font-size:.84rem;
+  color:var(--muted);
+  margin:0
+}
+.holder-step .decision strong{
+  color:var(--blue-light);
+  font-weight:600
+}
+.holder-media{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:12px;
+  min-width:0
+}
+.holder-media.two{
+  grid-template-columns:repeat(2,minmax(0,1fr))
+}
+.holder-media figure{
+  background:#0d1424;
+  border:1px solid var(--border);
+  border-radius:10px;
+  overflow:hidden;
+  min-width:0
+}
+.holder-media a{
+  display:block;
+  overflow:hidden
+}
+.holder-media img{
+  display:block;
+  width:100%;
+  height:270px;
+  object-fit:contain;
+  background:#0d1424;
+  transition:opacity .2s
+}
+.holder-media.two img{height:220px}
+.holder-media a:hover img{opacity:.88}
+.holder-media figcaption{
+  padding:9px 12px;
+  color:var(--muted);
+  font-size:.77rem;
+  line-height:1.55
+}
+.holder-result{
+  margin:20px 28px 28px;
+  padding:18px 20px;
+  background:rgba(6,182,212,.06);
+  border:1px solid rgba(6,182,212,.24);
+  border-radius:12px
+}
+.holder-result .skills-grid{margin-top:13px}
+.holder-result .skill-pill{font-size:.73rem}
+
+a:focus-visible{
+  outline:2px solid var(--cyan);
+  outline-offset:3px
+}
+
+/* RESPONSIVE LAYOUT */
+
+@media(max-width:800px){
+  nav{padding:0 16px;gap:16px}
+  .holder-step{
+    grid-template-columns:minmax(0,1fr);
+    gap:12px
+  }
+}
+
+@media(max-width:640px){
+  header h1{font-size:1.8rem}
+  nav ul{gap:13px;padding:8px 2px}
+  nav ul a{font-size:0.75rem}
+  .container{padding-left:14px;padding-right:14px}
+  .img-grid-3{
+    grid-template-columns:repeat(2,1fr)
+  }
+  .img-grid-2{
+    grid-template-columns:repeat(2,minmax(0,1fr))
+  }
+  .holder-project .project-header{
+    padding:20px 16px 18px
+  }
+  .holder-brief,.holder-result{
+    margin-left:16px;
+    margin-right:16px;
+    padding:14px
+  }
+  .holder-constraints{grid-template-columns:1fr}
+  .holder-process{
+    margin-left:31px;
+    margin-right:16px;
+    padding-left:21px
+  }
+  .holder-step::before{left:-37px}
+  .holder-media.two{grid-template-columns:1fr}
+  .holder-media img,
+  .holder-media.two img{
+    height:auto;
+    max-height:340px
+  }
+  .contact-item{
+    max-width:100%;
+    overflow-wrap:anywhere
+  }
+  .contact-item span{flex-shrink:0}
+}
 </style>
 </head>
+
 <body>
+
+<!-- NAVIGATION -->
 
 <nav>
   <div class="logo">UP.exe</div>
@@ -85,33 +635,61 @@ footer{text-align:center;padding:30px 20px;color:var(--muted);font-size:0.78rem;
   </ul>
 </nav>
 
+<!-- HEADER -->
+
 <header>
   <img src="head.jpg" alt="Utsab Pandey">
+
   <h1>Utsab Pandey</h1>
-  <p class="subtitle">Mechanical Engineering Honors Student · Texas State University</p>
+
+  <p class="subtitle">
+    Mechanical Engineering Honors Student · Texas State University
+  </p>
+
   <div class="tags">
     <span class="tag">4.0 GPA · President's List</span>
     <span class="tag">NSF / NIH / USDA Researcher</span>
     <span class="tag">Autodesk Ambassador</span>
-    <span class="tag green">🟢 Open to Summer 2027 Internships & Co-op · CPT Authorized</span>
+    <span class="tag green">
+      🟢 Open to Summer 2027 Internships & Co-op · CPT Authorized
+    </span>
   </div>
-  <a href="Utsab_Pandey_Resume.pdf" class="btn" download>⬇ Download Resume</a>
+
+  <a href="Utsab_Pandey_Resume.pdf" class="btn" download>
+    ⬇ Download Resume
+  </a>
 </header>
 
 <div class="container">
 
+  <!-- ABOUT -->
+
   <div class="section-title" id="about">About</div>
+
   <div class="card">
     <p class="about-text">
-      Mechanical Engineering Honors sophomore at Texas State University with a <strong>4.0 GPA</strong> and active <strong>NSF/NIH/USDA-funded undergraduate researcher</strong> in AFM parametric sensing.
-      Hands-on experience across CAD design, precision fabrication, thermal systems, and nanoscale measurement.
-      Official <strong>Autodesk Design & Make Ambassador</strong>, certified in AutoCAD and MATLAB.
-      Seeking Summer 2027 internships and co-op opportunities in mechanical, manufacturing, or product engineering.
+      Mechanical Engineering Honors student at Texas State
+      University with a <strong>4.0 GPA</strong> and active
+      <strong>NSF/NIH/USDA-funded undergraduate researcher</strong>
+      in AFM parametric sensing.
+
+      Hands-on experience across CAD design, precision fabrication,
+      thermal systems, and nanoscale measurement.
+
+      Official <strong>Autodesk Design & Make Ambassador</strong>,
+      certified in AutoCAD and MATLAB.
+
+      Seeking Summer 2027 internships and co-op opportunities
+      in mechanical, manufacturing, or product engineering.
+
       <strong>CPT-authorized — no sponsorship required.</strong>
     </p>
   </div>
 
+  <!-- TECHNICAL SKILLS -->
+
   <div class="section-title" id="skills">Technical Skills</div>
+
   <div class="card">
     <div class="skills-grid">
       <span class="skill-pill">SolidWorks</span>
@@ -136,81 +714,610 @@ footer{text-align:center;padding:30px 20px;color:var(--muted);font-size:0.78rem;
     </div>
   </div>
 
-  <div class="section-title" id="projects">Engineering Projects</div>
+  <!-- ENGINEERING PROJECTS -->
 
-  <!-- NEW: Thermal Radiation Simulation -->
-  <div class="project-card">
-    <div class="project-header">
-      <h3>Biomass Pyrolysis Reactor — Thermal Radiation Simulation</h3>
-      <p>Conducted steady-state thermal radiation simulation in SolidWorks Simulation on a double-jacket biomass pyrolysis reactor. Applied 800 W heat input to the inner jacket (Alloy Steel, 700 °C) and modeled surface-to-ambient radiation to the outer jacket (Plain Carbon Steel, 25 °C). Configured physically accurate oxidized emissivity values (ε = 0.70 inner, ε = 0.80 outer). Results confirmed a peak temperature of 986 K at the inner jacket with the outer jacket remaining near ambient — validating effective thermal isolation. Produced a full professional engineering report documenting simulation methodology, Stefan-Boltzmann analysis, material selection rationale, and interpreted results.</p>
-    </div>
-    <div class="img-grid img-grid-1">
-      <img src="pyrolysis_bioreactor_simulation_image.png" alt="SolidWorks Thermal Radiation Simulation — Pyrolysis Reactor">
-    </div>
-    <div style="padding:6px 6px 0">
-      <div class="video-label" style="padding:12px 18px 8px">▶ &nbsp;Thermal Radiation Simulation — SolidWorks Walkthrough</div>
-      <video controls src="simulation.mp4" style="border-radius:10px;width:100%;max-height:360px;background:#000;display:block;margin-bottom:6px"></video>
-    </div>
-    <div class="sim-download-bar">
-      <span>📄 Full simulation report with methodology, analysis & results</span>
-      <a href="Pyrolysis_Bioreactor_Thermal_Report.pdf" download>⬇ Download Report (PDF)</a>
-    </div>
+  <div class="section-title" id="projects">
+    Engineering Projects
   </div>
 
-  <!-- Existing: Pyrolysis Reactor Design -->
-  <div class="project-card">
+  <!-- ====================================
+       NEW PROJECT: AFM CANTILEVER HOLDER
+  ===================================== -->
+
+  <article class="project-card holder-project"
+           id="cantilever-holder"
+           aria-labelledby="holder-title">
+
     <div class="project-header">
-      <h3>Pyrolysis Reactor Design</h3>
-      <p>Designed full reactor geometry in SolidWorks for high-temperature (~1000°C) biomass conversion. Applied heat transfer and fluid dynamics to optimize thermal distribution and gas flow. Selected high-temperature materials with insulation and pressure containment systems. Stress and thermal analysis validated design integrity across all operating conditions.</p>
+
+      <p class="holder-context">
+        Mechanical Design · Research Instrumentation
+      </p>
+
+      <h3 id="holder-title">
+        Custom AFM Cantilever Holder — From Concept to Integration
+      </h3>
+
+      <p>
+        Developed a custom holder from scratch as part of our
+        AFM research team, translating the requirements of a
+        delicate cantilever into a compact, fabricated mechanical
+        assembly for optical sensing and electrostatic actuation
+        experiments.
+      </p>
+
     </div>
+
+    <!-- PROBLEM DEFINITION -->
+
+    <div class="holder-brief">
+
+      <h4>Define the Engineering Problem</h4>
+
+      <p>
+        Our experimental setup needed a way to support the
+        cantilever chip securely while leaving the active
+        cantilever exposed for alignment with the optical fiber
+        and providing an electrical connection for electrostatic
+        actuation.
+      </p>
+
+      <ul class="holder-constraints">
+        <li>
+          Compact geometry suitable for the research setup
+        </li>
+        <li>
+          Secure chip retention without obstructing
+          the cantilever
+        </li>
+        <li>
+          Removable mounting with magnetic attachment
+        </li>
+        <li>
+          Accessible conductive contact for electrical actuation
+        </li>
+      </ul>
+
+    </div>
+
+    <ol class="holder-process"
+        aria-label="Engineering design and development process">
+
+      <!-- STEP 1: CONCEPT DEVELOPMENT -->
+
+      <li class="holder-step" data-step="01">
+
+        <div>
+
+          <h4>Concept Development</h4>
+
+          <p>
+            Started with whiteboard sketches to translate the
+            mounting problem into a physical design. Explored
+            a dedicated chip slot, fastener hole, magnetic
+            mounting recess and a clamping concept, taking
+            the chip dimensions and available space into account.
+          </p>
+
+          <p class="decision">
+            <strong>Design decision:</strong>
+            Separate the functions of chip positioning,
+            clamping and attachment to the experimental stage.
+          </p>
+
+        </div>
+
+        <div class="holder-media two">
+
+          <figure>
+            <a href="concept_development_2.jpg"
+               target="_blank"
+               rel="noopener"
+               aria-label="Open full initial concept sketch">
+
+              <img src="concept_development_2.jpg"
+                   alt="Whiteboard sketches showing magnetic mounting, cantilever slot and clamping concepts"
+                   loading="lazy"
+                   decoding="async">
+
+            </a>
+
+            <figcaption>
+              Initial concept sketches and mounting approach.
+            </figcaption>
+          </figure>
+
+          <figure>
+            <a href="concept_development_1.webp"
+               target="_blank"
+               rel="noopener"
+               aria-label="Open full detailed concept sketch">
+
+              <img src="concept_development_1.webp"
+                   alt="Close-up of whiteboard sketch showing chip slot, fastener hole and preliminary dimensions"
+                   loading="lazy"
+                   decoding="async">
+
+            </a>
+
+            <figcaption>
+              Detailed sketch of chip slot and fastener geometry.
+            </figcaption>
+          </figure>
+
+        </div>
+
+      </li>
+
+      <!-- STEP 2: PROTOTYPING -->
+
+      <li class="holder-step" data-step="02">
+
+        <div>
+
+          <h4>Prototype and Iterate</h4>
+
+          <p>
+            Converted the initial concepts into small
+            3D-printed prototypes. Explored different mounting
+            layouts, including single- and four-magnet
+            configurations, before progressing to the
+            assembled holder.
+          </p>
+
+          <p class="decision">
+            <strong>Design decision:</strong>
+            Use rapid prototyping to compare mounting geometries
+            and assess component fit before final assembly.
+          </p>
+
+        </div>
+
+        <div class="holder-media">
+
+          <figure>
+            <a href="prototypes.jpg"
+               target="_blank"
+               rel="noopener"
+               aria-label="Open full prototype photograph">
+
+              <img src="prototypes.jpg"
+                   alt="Multiple yellow prototype holder bodies with different mounting-hole and magnet layouts"
+                   loading="lazy"
+                   decoding="async">
+
+            </a>
+
+            <figcaption>
+              Early 3D-printed iterations with alternative
+              mounting layouts.
+            </figcaption>
+
+          </figure>
+
+        </div>
+
+      </li>
+
+      <!-- STEP 3: FABRICATION AND ASSEMBLY -->
+
+      <li class="holder-step" data-step="03">
+
+        <div>
+
+          <h4>Fabrication and Assembly</h4>
+
+          <p>
+            Assembled the printed holder body with a
+            screw-fastened copper strip and the cantilever chip.
+            The strip serves as a mechanical contact and
+            provides a conductive interface, while the chip
+            slot leaves the cantilever accessible.
+          </p>
+
+          <p class="decision">
+            <strong>Design decision:</strong>
+            Combine an electrically conductive metal contact
+            with a compact polymer body rather than make the
+            entire holder conductive.
+          </p>
+
+        </div>
+
+        <div class="holder-media">
+
+          <figure>
+
+            <a href="assembeld_part.jpg"
+               target="_blank"
+               rel="noopener"
+               aria-label="Open full assembled holder photograph">
+
+              <img src="assembeld_part.jpg"
+                   alt="Assembled blue 3D-printed cantilever holder with a copper strip secured by a screw"
+                   loading="lazy"
+                   decoding="async">
+
+            </a>
+
+            <figcaption>
+              Assembly showing the copper contact,
+              fastener and holder body.
+            </figcaption>
+
+          </figure>
+
+        </div>
+
+      </li>
+
+      <!-- STEP 4: FINAL PRODUCT -->
+
+      <li class="holder-step" data-step="04">
+
+        <div>
+
+          <h4>Final Product</h4>
+
+          <p>
+            Developed a compact final assembly incorporating
+            four magnets on its underside. The removable
+            magnetic mounting arrangement is intended to
+            simplify installation and handling of the holder
+            within the experimental setup.
+          </p>
+
+          <p class="decision">
+            <strong>Design decision:</strong>
+            Integrate the mounting and electrical-contact features
+            into a single removable component.
+          </p>
+
+        </div>
+
+        <div class="holder-media">
+
+          <figure>
+
+            <a href="final_product.webp"
+               target="_blank"
+               rel="noopener"
+               aria-label="Open full final holder photograph">
+
+              <img src="final_product.webp"
+                   alt="Finished blue cantilever holder viewed from underneath showing four circular magnets"
+                   loading="lazy"
+                   decoding="async">
+
+            </a>
+
+            <figcaption>
+              Finished holder with a four-magnet
+              mounting interface.
+            </figcaption>
+
+          </figure>
+
+        </div>
+
+      </li>
+
+      <!-- STEP 5: RESEARCH INTEGRATION -->
+
+      <li class="holder-step" data-step="05">
+
+        <div>
+
+          <h4>Experimental Integration</h4>
+
+          <p>
+            Installed the holder in the optical-fiber/cantilever
+            research setup and aligned the fiber with the
+            exposed cantilever. The assembly supports ongoing
+            work on optical displacement sensing, electrostatic
+            excitation and parametric stiffness modulation.
+          </p>
+
+          <p class="decision">
+            <strong>Next engineering check:</strong>
+            Characterize mounting repeatability, electrical
+            continuity and alignment stability during experiments.
+          </p>
+
+        </div>
+
+        <div class="holder-media">
+
+          <figure>
+
+            <a href="afmcon.webp"
+               target="_blank"
+               rel="noopener"
+               aria-label="Open full AFM integration photograph">
+
+              <img src="afmcon.webp"
+                   alt="Magnified view of an optical fiber positioned near the tip of an AFM cantilever"
+                   loading="lazy"
+                   decoding="async">
+
+            </a>
+
+            <figcaption>
+              Close-up of optical fiber and cantilever
+              alignment in the research setup.
+            </figcaption>
+
+          </figure>
+
+        </div>
+
+      </li>
+
+    </ol>
+
+    <!-- ENGINEERING OUTCOME -->
+
+    <div class="holder-result">
+
+      <h4>Engineering Outcome</h4>
+
+      <p>
+        Delivered a physical cantilever holder from an initial
+        sketch through iterative fabrication and integration
+        into a research apparatus. The project demonstrates
+        requirement-driven design across mechanical mounting,
+        electrical interfacing and experimental accessibility.
+      </p>
+
+      <div class="skills-grid"
+           aria-label="Skills demonstrated">
+
+        <span class="skill-pill">Concept Development</span>
+        <span class="skill-pill">Mechanical Design</span>
+        <span class="skill-pill">Rapid Prototyping</span>
+        <span class="skill-pill">3D Printing</span>
+        <span class="skill-pill">Electromechanical Assembly</span>
+        <span class="skill-pill">Precision Instrumentation</span>
+
+      </div>
+
+    </div>
+
+  </article>
+
+  <!-- THERMAL RADIATION SIMULATION -->
+
+  <div class="project-card">
+
+    <div class="project-header">
+
+      <h3>
+        Biomass Pyrolysis Reactor — Thermal Radiation Simulation
+      </h3>
+
+      <p>
+        Conducted steady-state thermal radiation simulation in
+        SolidWorks Simulation on a double-jacket biomass
+        pyrolysis reactor. Applied 800 W heat input to the inner
+        jacket (Alloy Steel, 700 °C) and modeled
+        surface-to-ambient radiation to the outer jacket
+        (Plain Carbon Steel, 25 °C).
+
+        Configured physically accurate oxidized emissivity values
+        (ε = 0.70 inner, ε = 0.80 outer).
+
+        Results confirmed a peak temperature of 986 K at the
+        inner jacket with the outer jacket remaining near ambient
+        — validating effective thermal isolation.
+
+        Produced a full professional engineering report
+        documenting simulation methodology, Stefan-Boltzmann
+        analysis, material selection rationale, and interpreted
+        results.
+      </p>
+
+    </div>
+
+    <div class="img-grid img-grid-1">
+
+      <img src="pyrolysis_bioreactor_simulation_image.png"
+           alt="SolidWorks Thermal Radiation Simulation — Pyrolysis Reactor">
+
+    </div>
+
+    <div style="padding:6px 6px 0">
+
+      <div class="video-label"
+           style="padding:12px 18px 8px">
+        Thermal Radiation Simulation — SolidWorks Walkthrough
+      </div>
+
+      <video controls
+             src="simulation.mp4"
+             style="border-radius:10px;width:100%;max-height:360px;background:#000;display:block;margin-bottom:6px">
+      </video>
+
+    </div>
+
+    <div class="sim-download-bar">
+
+      <span>
+        📄 Full simulation report with methodology,
+        analysis & results
+      </span>
+
+      <a href="Pyrolysis_Bioreactor_Thermal_Report.pdf" download>
+        ⬇ Download Report (PDF)
+      </a>
+
+    </div>
+
+  </div>
+
+  <!-- PYROLYSIS REACTOR DESIGN -->
+
+  <div class="project-card">
+
+    <div class="project-header">
+
+      <h3>Pyrolysis Reactor Design</h3>
+
+      <p>
+        Designed full reactor geometry in SolidWorks for
+        high-temperature (~1000°C) biomass conversion.
+
+        Applied heat transfer and fluid dynamics to optimize
+        thermal distribution and gas flow.
+
+        Selected high-temperature materials with insulation
+        and pressure containment systems.
+
+        Stress and thermal analysis validated design
+        integrity across all operating conditions.
+      </p>
+
+    </div>
+
     <div class="img-grid img-grid-3">
       <img src="pyro1.png" alt="Pyrolysis Reactor">
       <img src="pyroinner.png" alt="Reactor Interior">
       <img src="pyrolid.png" alt="Reactor Lid">
     </div>
+
   </div>
 
+  <!-- ATM ACCESSIBILITY DEVICE -->
+
   <div class="project-card">
+
     <div class="project-header">
+
       <h3>ATM Accessibility Device</h3>
-      <p>Designed a linkage-based interface mechanism to improve ATM accessibility for disabled users. Developed and iterated CAD models through multiple design cycles. Fabricated and validated physical prototypes using 3D printing, confirming linkage performance against accessibility requirements.</p>
+
+      <p>
+        Designed a linkage-based interface mechanism to improve
+        ATM accessibility for disabled users.
+
+        Developed and iterated CAD models through multiple
+        design cycles.
+
+        Fabricated and validated physical prototypes using
+        3D printing, confirming linkage performance against
+        accessibility requirements.
+      </p>
+
     </div>
+
     <div class="img-grid img-grid-3">
       <img src="atm1.jpg.jpg" alt="ATM Device">
       <img src="atm2.jpg.jpg" alt="ATM Linkage">
       <img src="atm3.jpg.jpg" alt="ATM Prototype">
     </div>
+
   </div>
 
+  <!-- FUSION SPLICING -->
+
   <div class="project-card">
+
     <div class="project-header">
+
       <h3>Fusion Splicing — Optical Fiber Alignment</h3>
-      <p>Precision optical fiber alignment and nanoscale splicing achieving ~0.01 dB fusion loss. Developed alignment protocols for sub-millimeter fiber geometries used in AFM cantilever actuation research.</p>
+
+      <p>
+        Precision optical fiber alignment and nanoscale
+        splicing achieving ~0.01 dB fusion loss.
+
+        Developed alignment protocols for sub-millimeter
+        fiber geometries used in AFM cantilever actuation
+        research.
+      </p>
+
     </div>
+
     <div class="img-grid img-grid-2">
       <img src="fusion1.jpg.jpg" alt="Fusion Splice 1">
       <img src="fusion2.jpg.jpg" alt="Fusion Splice 2">
     </div>
+
   </div>
 
+  <!-- SPARKI ROBOT -->
+
   <div class="project-card">
+
     <div class="project-header">
+
       <h3>Sparki Robot + Egg Mechanism</h3>
-      <p>Developed passive geometry-based mechanism to reorient objects without active control. Integrated Arduino sensors and robotic system for real-time interaction. Demonstrated constraint-based mechanical design principles in a hands-on robotics context.</p>
+
+      <p>
+        Developed passive geometry-based mechanism to
+        reorient objects without active control.
+
+        Integrated Arduino sensors and robotic system
+        for real-time interaction.
+
+        Demonstrated constraint-based mechanical design
+        principles in a hands-on robotics context.
+      </p>
+
     </div>
+
     <div class="img-grid img-grid-3">
       <img src="sparki1.jpg.jpg" alt="Sparki Robot">
       <img src="sparki2.jpg.jpg" alt="Sparki Setup">
       <img src="egg1.png" alt="Egg Mechanism">
     </div>
+
   </div>
 
-  <div class="section-title" id="research">Research</div>
+  <!-- RESEARCH -->
+
+  <div class="section-title" id="research">
+    Research
+  </div>
+
   <div class="project-card">
+
     <div class="project-header">
-      <h3>AFM Parametric Sensing — NSF/NIH/USDA Funded (2025–Present)</h3>
-      <p>Engineered precision Ag-coated optical fiber electrodes for AFM cantilever actuation, incorporating TiO₂ dielectric insulation layer achieving ~30% target reflectivity. Developed repeatable epoxy masking process enabling selective thin-film deposition on sub-millimeter fiber geometries. Executed chemical silver deposition (AgNO₃ + glucose reduction) producing uniform thin films. Investigated electrostatic coupling and parametric stiffness modulation (2f₀) for cantilever control, exploring noise squeezing to push force sensitivity beyond thermal noise limits.</p>
+
+      <h3>
+        AFM Parametric Sensing — NSF/NIH/USDA Funded
+        (2025–Present)
+      </h3>
+
+      <p>
+        Engineered precision Ag-coated optical fiber electrodes
+        for AFM cantilever actuation, incorporating TiO₂
+        dielectric insulation layer achieving ~30% target
+        reflectivity.
+
+        Developed repeatable epoxy masking process enabling
+        selective thin-film deposition on sub-millimeter
+        fiber geometries.
+
+        Executed chemical silver deposition
+        (AgNO₃ + glucose reduction) producing uniform thin films.
+
+        Investigated electrostatic coupling and parametric
+        stiffness modulation (2f₀) for cantilever control,
+        exploring noise squeezing to push force sensitivity
+        beyond thermal noise limits.
+      </p>
+
     </div>
+
+    <div style="padding:0 24px 16px">
+
+      <a href="#cantilever-holder"
+         style="color:var(--blue-light);font-size:.88rem;font-weight:600;text-decoration:underline;text-underline-offset:3px">
+
+        View the custom cantilever holder development process
+
+      </a>
+
+    </div>
+
     <div class="img-grid img-grid-3">
       <img src="lab1.jpg" alt="AFM Lab">
       <img src="lab2.jpg" alt="AFM Setup">
@@ -219,87 +1326,272 @@ footer{text-align:center;padding:30px 20px;color:var(--muted);font-size:0.78rem;
       <img src="l2.jpg" alt="Lab Work 2">
       <img src="l3.jpg" alt="Lab Work 3">
     </div>
+
   </div>
 
-  <div class="section-title" id="conference">TXST STEM Conference</div>
+  <!-- CONFERENCE -->
+
+  <div class="section-title" id="conference">
+    TXST STEM Conference
+  </div>
+
   <div class="project-card">
+
     <div class="project-header">
+
       <h3>Texas State STEM Research Conference</h3>
-      <p>Presented undergraduate research at the TXST STEM Conference, showcasing work on AFM parametric sensing and precision optical fiber electrode fabrication funded by NSF/NIH/USDA.</p>
+
+      <p>
+        Presented undergraduate research at the TXST STEM
+        Conference, showcasing work on AFM parametric sensing
+        and precision optical fiber electrode fabrication
+        funded by NSF/NIH/USDA.
+      </p>
+
     </div>
+
     <div class="img-grid img-grid-2">
-      <img src="poster1.jpg.jpg" alt="TXST STEM Conference Poster 1">
-      <img src="poster2.jpg.jpg" alt="TXST STEM Conference Poster 2">
+
+      <img src="poster1.jpg.jpg"
+           alt="TXST STEM Conference Poster 1">
+
+      <img src="poster2.jpg.jpg"
+           alt="TXST STEM Conference Poster 2">
+
     </div>
+
   </div>
 
-  <div class="section-title" id="videos">Project Videos</div>
+  <!-- PROJECT VIDEOS -->
+
+  <div class="section-title" id="videos">
+    Project Videos
+  </div>
+
   <div class="card">
+
     <div class="video-block">
-      <div class="video-label">Working with Arduino</div>
+
+      <div class="video-label">
+        Working with Arduino
+      </div>
+
       <video controls src="vid1.mp4"></video>
+
     </div>
+
     <div class="video-block" style="margin-top:22px">
-      <div class="video-label">Working with Sensors</div>
+
+      <div class="video-label">
+        Working with Sensors
+      </div>
+
       <video controls src="vid2.mp4"></video>
+
     </div>
+
     <div class="video-block" style="margin-top:22px">
-      <div class="video-label">Understanding and making Gears Ratio</div>
+
+      <div class="video-label">
+        Understanding and Making Gear Ratios
+      </div>
+
       <video controls src="vid3.mp4"></video>
+
     </div>
+
     <div class="video-block" style="margin-top:22px">
-      <div class="video-label">AFM Lab Demo</div>
+
+      <div class="video-label">
+        AFM Lab Demo
+      </div>
+
       <video controls src="lab5.mp4"></video>
+
     </div>
+
   </div>
 
-  <div class="section-title" id="certs">Certifications & Awards</div>
-  <div class="card">
-    <ul class="cert-list">
-      <li><div>Autodesk Design & Make Ambassador<span class="date">2025 – Present</span></div></li>
-      <li><div>AutoCAD Certified — Autodesk<span class="date">Mar 2025</span></div></li>
-      <li><div>MATLAB Certified<span class="date">Apr 2025</span></div></li>
-      <li><div>Autodesk Fusion 360 Certified<span class="date">Apr 2025</span></div></li>
-      <li><div>Electronics Foundations: Basic Circuits<span class="date">Apr 2025</span></div></li>
-      <li><div>Learning Arduino: Foundations<span class="date">Apr 2025</span></div></li>
-      <li><div>NSF / NIH / USDA Undergraduate Research Funding<span class="date">Oct 2025 – Oct 2029</span></div></li>
-      <li><div>President's Honors Scholarship<span class="date">Texas State University</span></div></li>
-      <li><div>President's List<span class="date">Spring & Fall 2025</span></div></li>
-      <li><div>Honors College Scholar<span class="date">Texas State University</span></div></li>
-    </ul>
+  <!-- CERTIFICATIONS AND AWARDS -->
+
+  <div class="section-title" id="certs">
+    Certifications & Awards
   </div>
+
+  <div class="card">
+
+    <ul class="cert-list">
+
+      <li>
+        <div>
+          Autodesk Design & Make Ambassador
+          <span class="date">2025 – Present</span>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          AutoCAD Certified — Autodesk
+          <span class="date">Mar 2025</span>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          MATLAB Certified
+          <span class="date">Apr 2025</span>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          Autodesk Fusion 360 Certified
+          <span class="date">Apr 2025</span>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          Electronics Foundations: Basic Circuits
+          <span class="date">Apr 2025</span>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          Learning Arduino: Foundations
+          <span class="date">Apr 2025</span>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          NSF / NIH / USDA Undergraduate Research Funding
+          <span class="date">Oct 2025 – Oct 2029</span>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          President's Honors Scholarship
+          <span class="date">Texas State University</span>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          President's List
+          <span class="date">Spring & Fall 2025</span>
+        </div>
+      </li>
+
+      <li>
+        <div>
+          Honors College Scholar
+          <span class="date">Texas State University</span>
+        </div>
+      </li>
+
+    </ul>
+
+  </div>
+
+  <!-- LEADERSHIP -->
 
   <div class="section-title">Leadership</div>
+
   <div class="card">
+
     <div class="lead-item">
+
       <h4>Supplemental Instruction Leader</h4>
-      <div class="role-meta">Engineering & General Chemistry · Texas State University · Fall 2025 – May 2026</div>
-      <p>Designed and led structured learning sessions for 90+ students covering thermodynamics, kinetics, and energy systems.</p>
+
+      <div class="role-meta">
+        Engineering & General Chemistry · Texas State University
+        · Fall 2025 – May 2026
+      </div>
+
+      <p>
+        Designed and led structured learning sessions
+        for 90+ students covering thermodynamics,
+        kinetics, and energy systems.
+      </p>
+
     </div>
+
     <div class="lead-item">
+
       <h4>Autodesk Design & Make Ambassador</h4>
-      <div class="role-meta">Autodesk · 2025–Present</div>
-      <p>Conducted hands-on workshops on Fusion 360, AutoCAD, parametric modeling, stress analysis, and prototyping for engineering students campus-wide.</p>
+
+      <div class="role-meta">
+        Autodesk · 2025–Present
+      </div>
+
+      <p>
+        Conducted hands-on workshops on Fusion 360, AutoCAD,
+        parametric modeling, stress analysis, and prototyping
+        for engineering students campus-wide.
+      </p>
+
     </div>
+
     <div class="lead-item" style="margin-bottom:0">
+
       <h4>Campus Organizations</h4>
-      <div class="role-meta">Texas State University</div>
-      <p>Bobcat Aerospace · RAS IEEE (Robotics and Automation Society) — building a sumo bot</p>
+
+      <div class="role-meta">
+        Texas State University
+      </div>
+
+      <p>
+        Bobcat Aerospace · RAS IEEE
+        (Robotics and Automation Society)
+        — building a sumo bot
+      </p>
+
     </div>
+
   </div>
 
-  <div class="section-title" id="contact">Contact</div>
+  <!-- CONTACT -->
+
+  <div class="section-title" id="contact">
+    Contact
+  </div>
+
   <div class="card">
+
     <div class="contact-grid">
-      <a href="tel:+17372130049" class="contact-item"><span>📞</span> +1 (737) 213-0049</a>
-      <a href="mailto:pandeyutsab554@gmail.com" class="contact-item"><span>📧</span> pandeyutsab554@gmail.com</a>
-      <a href="https://linkedin.com/in/utsab-pandey-500515246" target="_blank" class="contact-item"><span>🔗</span> LinkedIn Profile</a>
+
+      <a href="tel:+17372130049"
+         class="contact-item">
+        <span>📞</span>
+        +1 (737) 213-0049
+      </a>
+
+      <a href="mailto:pandeyutsab554@gmail.com"
+         class="contact-item">
+        <span>📧</span>
+        pandeyutsab554@gmail.com
+      </a>
+
+      <a href="https://linkedin.com/in/utsab-pandey-500515246"
+         target="_blank"
+         rel="noopener"
+         class="contact-item">
+        <span>🔗</span>
+        LinkedIn Profile
+      </a>
+
     </div>
+
   </div>
 
 </div>
 
-<footer>© 2026 Utsab Pandey · Mechanical Engineer · Texas State University</footer>
+<footer>
+  © 2026 Utsab Pandey · Mechanical Engineer · Texas State University
+</footer>
 
 </body>
 </html>
